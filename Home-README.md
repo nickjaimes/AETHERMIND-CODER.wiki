@@ -1,6 +1,9 @@
 
 AETHERMIND CODER: Quantum-Biological Programming AI
 
+**Architecture Type:** Hybrid Encoder–Coder–Decoder with Programming-Native Intelligence
+
+
 <div align="center">https://img.shields.io/badge/AETHERMIND-CODER-8A2BE2
 https://img.shields.io/badge/Version-2.0-blue
 https://img.shields.io/badge/License-Apache%202.0-green
